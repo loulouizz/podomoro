@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podomoro - Timer Pomodoro com Uvas</title>
+  <meta name="description"
+    content="Podomoro: timer de estudo. Técnica Pomodoro implementada com foco, histórico visual e progresso.">
+  <meta property="og:title" content="Podomoro - Timer Pomodoro com Uvas">
+  <meta property="og:description" content="Técnica Pomodoro reinventada. Foco, histórico e progresso — tudo em um app.">
+  <meta property="og:image" content="./assets/logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="./assets/logo.png" alt="Podomoro logo" width="32" height="32">
+        <span>Podomoro</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#historia">História</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-logo-wrapper">
+        <img src="./assets/logo.png" alt="Podomoro" class="hero-logo" width="80" height="80">
+      </div>
+      <h1 class="hero-title">PODOMORO</h1>
+      <p class="hero-tagline">Timer de estudo</p>
+      <p class="hero-description">Implementação do método Pomodoro focando na experiência do usuário</p>
+      <a href="#" class="btn-cta">Baixar na Play Store</a>
+      <div class="streak-dots">
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot empty"></span>
+      </div>
+    </div>
+    <a href="#historia" class="scroll-indicator" aria-label="Rolar para baixo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </a>
+  </section>
+
+  <!-- História -->
+  <section class="section section-story" id="historia">
+    <div class="container">
+      <div class="story-layout reveal">
+        <div class="story-text">
+          <h2 class="section-title">Por que Podomoro?</h2>
+          <p>
+            A técnica Pomodoro original tem como símbolo um tomate. Mas durante meus estudos de coreano, descobri que
+            <strong>포도 (podo)</strong> significa <strong>uva</strong> — então criei o nome brincando com a ordem das
+            sílabas
+          </p>
+          <img src="./assets/syllable-swap.png" alt="Pomodoro vira Podomoro: sílabas MO e DO trocam de lugar"
+            class="syllable-swap-img">
+          <p>
+            Daí nasceu o Podomoro — um timer de estudo com tema de uva, feito para quem quer registrar sessões de foco
+            de um jeito fácil, divertido e visual.
+          </p>
+          <p>
+            Criei o app que eu gostaria de usar, não porque já não existia ideia algo parecido, mas para experienciar o
+            processo de desenvolvimento desde a ideia até o lançamento. Além de também, poder personalizar o quanto eu
+            quiser.
+          </p>
+        </div>
+        <div class="story-visual">
+          <svg class="grape-svg" viewBox="0 0 465.107 465.107" xmlns="http://www.w3.org/2000/svg" aria-label="Uva">
+            <g fill="#4A148C">
+              <path
+                d="M73.538,465.107c25.321,0,47.325-14.371,58.371-35.367c-10.941-9.787-19.094-22.565-23.175-37.083 c-5.422,1.195-11.03,1.87-16.802,1.87c-28.873,0-54.071-15.778-67.597-39.115c-10.38,11.656-16.745,26.954-16.745,43.756 C7.583,435.527,37.171,465.107,73.538,465.107z" />
+              <path
+                d="M30.863,341.211c0.788,1.935,1.674,3.829,2.642,5.666c11.03,21.045,33.059,35.457,58.42,35.457 c4.95,0,9.762-0.593,14.412-1.634c-0.35-2.999-0.577-6.04-0.577-9.128c0-9.462,1.772-18.493,4.869-26.889 c0.723-1.951,1.504-3.869,2.374-5.747c0.853-1.845,1.74-3.666,2.731-5.43c4.698-8.381,10.876-15.818,18.208-21.939 c-33.173-1.683-60.972-24.052-70.564-54.518c-22.085,10.673-37.391,33.221-37.391,59.347c0,6.544,0.992,12.859,2.772,18.834 C29.368,337.269,30.075,339.26,30.863,341.211z" />
+              <path
+                d="M169.642,324.491c-2.544-4.934-4.552-10.169-6.007-15.639c-0.024,0.008-0.041,0.016-0.065,0.024 c-2.032,0.658-4.024,1.414-5.966,2.26c-13.786,6.023-25.117,16.615-32.083,29.864c-0.984,1.87-1.878,3.78-2.674,5.747 c-0.845,2.065-1.577,4.186-2.211,6.357c-1.715,5.869-2.682,12.055-2.682,18.476c0,1.78,0.13,3.52,0.268,5.259 c0.171,2.13,0.447,4.219,0.813,6.283c0.358,2.024,0.813,4.016,1.357,5.966c3.008,10.9,8.714,20.687,16.412,28.556 c1.569,1.609,3.211,3.146,4.942,4.585c1.626,1.357,3.316,2.634,5.072,3.829c10.575,7.226,23.345,11.461,37.091,11.461 c36.359,0,65.939-29.58,65.939-65.947c0-1.829-0.13-3.625-0.276-5.422c-3.438,0.463-6.926,0.788-10.486,0.788 C208.847,366.938,182.632,349.657,169.642,324.491z" />
+              <path
+                d="M73.303,246.871c0.415,2.008,0.935,3.975,1.52,5.909c8.226,27.044,33.384,46.788,63.086,46.788 c5.926,0,11.64-0.862,17.103-2.333c1.975-0.536,3.918-1.154,5.82-1.861c0.146-0.057,0.285-0.106,0.431-0.154 c-0.171-2.122-0.325-4.251-0.325-6.413c0-2.731,0.146-5.43,0.423-8.096c1.935-18.696,10.51-35.432,23.296-47.869 c-7.909-11.096-12.989-24.313-14.184-38.643c-9.925,4.576-20.931,7.202-32.563,7.202c-17.151,0-32.986-5.625-45.886-15.038 c-12.347,11.99-20.053,28.726-20.053,47.26c0,2.439,0.154,4.837,0.415,7.21C72.603,242.872,72.896,244.896,73.303,246.871z" />
+              <path
+                d="M259.325,351.535c12.242-3.967,22.931-11.404,30.88-21.175 c-17.159-14.347-28.109-35.888-28.109-59.948c0-2.016,0.154-3.999,0.301-5.983c-4.593,0.845-9.299,1.349-14.127,1.349 c-12.908,0-25.069-3.203-35.806-8.763c-1.87-0.967-3.674-2.032-5.454-3.138c-1.837-1.146-3.617-2.374-5.349-3.666 c-3.268-2.439-6.365-5.08-9.21-7.99c-11.933,11.941-19.322,28.417-19.322,46.593c0,0.154,0.024,0.309,0.024,0.463 c0.008,1.674,0.114,3.316,0.252,4.958c0.057,0.65,0.089,1.301,0.163,1.943c0.154,1.382,0.39,2.739,0.626,4.097 c0.138,0.772,0.244,1.544,0.406,2.309c0.26,1.236,0.61,2.439,0.943,3.65c7.665,27.922,33.213,48.528,63.533,48.528 c2.837,0,5.609-0.244,8.356-0.593c2.04-0.26,4.056-0.593,6.031-1.04C255.448,352.673,257.407,352.152,259.325,351.535z" />
+              <path
+                d="M96.648,174.624c1.691,1.357,3.447,2.634,5.267,3.82c10.364,6.787,22.719,10.762,35.993,10.762 c11.86,0,22.963-3.186,32.587-8.689c0.122-1.301,0.317-2.569,0.504-3.845c0.309-2.178,0.675-4.324,1.162-6.438 c0.463-2.016,0.943-4.024,1.561-5.983c5.259-16.729,16.021-31.019,30.124-40.814c0-0.057,0.008-0.114,0.008-0.179 c0-36.359-29.588-65.939-65.947-65.939s-65.939,29.58-65.939,65.939c0,18.525,7.706,35.27,20.053,47.26 C93.494,171.958,95.038,173.332,96.648,174.624z" />
+              <path
+                d="M184.949,169.398c-0.154,0.553-0.285,1.114-0.431,1.666c-0.561,2.146-1.008,4.333-1.349,6.552 c-0.098,0.626-0.211,1.244-0.285,1.87c-0.228,1.861-0.358,3.747-0.431,5.657c-0.033,0.772-0.114,1.536-0.114,2.325 c0,0.057-0.008,0.122-0.008,0.179c0,13.892,4.341,26.776,11.713,37.416c1.154,1.666,2.365,3.276,3.658,4.82 c1.317,1.577,2.699,3.089,4.154,4.536c0.602,0.593,1.252,1.13,1.878,1.707c1.861,1.707,3.804,3.308,5.853,4.796 c1.805,1.317,3.674,2.536,5.609,3.666c9.738,5.682,21.02,8.99,33.083,8.99c5.617,0,11.039-0.78,16.249-2.105 c1.731-6.917,4.349-13.477,7.787-19.533c1.008-1.772,2.04-3.536,3.178-5.227c1.138-1.683,2.382-3.284,3.65-4.877 c8.868-11.136,20.712-19.752,34.319-24.743c0.447-3.097,0.756-6.243,0.756-9.462c0-17.631-6.999-33.636-18.314-45.479 c0.821-2.081,1.609-4.17,2.512-6.186c0.862-1.935,1.829-3.788,2.764-5.666c23.979-48.194,70.767-77.059,120.018-97.632 c19.053-7.958,10.697-39.432-8.641-31.352C354.389,25.619,302.309,58.467,273.42,113.733c-0.935,1.788-1.788,3.658-2.674,5.487 c-0.886,1.845-1.837,3.625-2.674,5.519c-6.251-1.975-12.9-3.048-19.801-3.048c-11.851,0-22.955,3.186-32.579,8.689 c-2.349,1.341-4.593,2.845-6.755,4.454c-2.731,2.04-5.324,4.243-7.698,6.665C193.679,149.214,188.021,158.757,184.949,169.398z" />
+              <path
+                d="M297.066,320.15c1.553,1.349,3.17,2.617,4.845,3.82c1.642,1.179,3.341,2.276,5.088,3.3 c9.771,5.739,21.11,9.08,33.238,9.08c36.359,0,65.939-29.58,65.939-65.939c0-36.367-29.588-65.947-65.939-65.947 c-5.617,0-11.039,0.78-16.249,2.105c-2.325,0.593-4.609,1.309-6.828,2.138c-2.65,0.992-5.243,2.113-7.722,3.43 c-7.852,4.17-14.77,9.868-20.346,16.712c-1.276,1.569-2.495,3.195-3.625,4.877c-1.154,1.723-2.243,3.503-3.235,5.332 c-1.195,2.203-2.227,4.495-3.17,6.844c-1.049,2.601-1.894,5.292-2.609,8.039c-0.593,2.292-1.057,4.617-1.406,6.999 c-0.447,3.097-0.756,6.243-0.756,9.462C274.29,290.261,283.15,308.047,297.066,320.15z" />
+              <path
+                d="M457.516,174.153c0,0-50.422-148.257-110.557-74.807 C286.816,172.795,415.516,202.603,457.516,174.153z" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Funcionalidades -->
+  <section class="section section-features" id="funcionalidades">
+    <div class="container">
+      <h2 class="section-title reveal">Funcionalidades</h2>
+      <div class="features-grid">
+
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">
+            <svg class="timer-ring" viewBox="0 0 100 100" width="56" height="56">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(123,97,255,0.15)" stroke-width="6" />
+              <circle class="timer-ring-progress" cx="50" cy="50" r="42" fill="none" stroke="#7B61FF" stroke-width="6"
+                stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="66" transform="rotate(-90 50 50)" />
+              <text x="50" y="54" text-anchor="middle" fill="#fff" font-size="16" font-family="Inter, sans-serif"
+                font-weight="600">25:00</text>
+            </svg>
+          </div>
+          <h3>Timer Circular</h3>
+          <p>Progresso visual com timer de 5 a 120 minutos. Arraste para ajustar o tempo de foco.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">
+            <div class="topic-circles">
+              <span style="background:#7B61FF"></span>
+              <span style="background:#E040FB"></span>
+              <span style="background:#40C4FF"></span>
+            </div>
+          </div>
+          <h3>Tópicos de Estudo</h3>
+          <p>Organize seus estudos com tópicos personalizáveis. Cada tópico com sua própria cor.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">
+            <div class="mini-heatmap">
+              <span class="hm-0"></span><span class="hm-1"></span><span class="hm-2"></span><span
+                class="hm-0"></span><span class="hm-3"></span><span class="hm-1"></span><span class="hm-0"></span>
+              <span class="hm-1"></span><span class="hm-0"></span><span class="hm-3"></span><span
+                class="hm-2"></span><span class="hm-0"></span><span class="hm-4"></span><span class="hm-1"></span>
+              <span class="hm-0"></span><span class="hm-2"></span><span class="hm-4"></span><span
+                class="hm-3"></span><span class="hm-1"></span><span class="hm-0"></span><span class="hm-2"></span>
+              <span class="hm-3"></span><span class="hm-1"></span><span class="hm-0"></span><span
+                class="hm-5"></span><span class="hm-4"></span><span class="hm-2"></span><span class="hm-3"></span>
+              <span class="hm-0"></span><span class="hm-0"></span><span class="hm-1"></span><span
+                class="hm-2"></span><span class="hm-0"></span><span class="hm-1"></span><span class="hm-0"></span>
+            </div>
+          </div>
+          <h3>Histórico Heatmap</h3>
+          <p>Visualize seu progresso com um calendário estilo GitHub. Quanto mais estuda, mais escuro o roxo.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-4">
+          <div class="feature-icon">
+            <div class="streak-dots-feature">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot empty"></span>
+            </div>
+          </div>
+          <h3>Streak de Foco</h3>
+          <p>Acompanhe sua sequência de sessões. 4 sessões de foco para uma pausa longa.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-5">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect x="12" y="6" width="24" height="36" rx="4" stroke="#7B61FF" stroke-width="2.5" fill="none" />
+              <circle cx="24" cy="38" r="2" fill="#7B61FF" />
+              <polygon points="21,20 21,28 28,24" fill="#7B61FF" />
+            </svg>
+          </div>
+          <h3>Timer em Background</h3>
+          <p>O timer continua rodando mesmo com o app minimizado. Som e vibração ao finalizar.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-6">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <path d="M24 6C14 6 8 14 8 24s6 18 16 18" stroke="#7B61FF" stroke-width="2.5" stroke-linecap="round"
+                fill="none" />
+              <path d="M24 6c10 0 16 8 16 18s-6 18-16 18" stroke="rgba(123,97,255,0.3)" stroke-width="2.5"
+                stroke-linecap="round" fill="none" />
+              <circle cx="24" cy="24" r="3" fill="#7B61FF" />
+              <circle cx="18" cy="14" r="1.5" fill="#E1BEE7" />
+              <circle cx="30" cy="14" r="1.5" fill="rgba(123,97,255,0.3)" />
+            </svg>
+          </div>
+          <h3>Modo Escuro</h3>
+          <p>Tema escuro elegante com tons de roxo. Ou modo claro se preferir.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section class="section section-steps" id="como-funciona">
+    <div class="container">
+      <h2 class="section-title reveal">Como Funciona</h2>
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step-circle">
+            <svg width="28" height="16" viewBox="0 0 28 16" fill="none">
+              <rect x="0.5" y="0.5" width="27" height="15" rx="7.5" stroke="#7B61FF" stroke-width="1" />
+              <circle cx="8" cy="8" r="4" fill="#7B61FF" />
+            </svg>
+          </div>
+          <h3>Escolha um tópico</h3>
+          <p>Selecione o que vai estudar</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-circle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+              <circle cx="12" cy="12" r="9" stroke="#7B61FF" />
+              <polyline points="12 7 12 12 15 15" stroke="#7B61FF" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>Ajuste o tempo</h3>
+          <p>De 5 a 120 minutos</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step active">
+          <div class="step-circle pulse">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <polygon points="9,6 9,18 19,12" fill="#fff" />
+            </svg>
+          </div>
+          <h3>Foque</h3>
+          <p>Timer roda, mesmo em background</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-circle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="12" width="4" height="9" rx="1" fill="#7B61FF" />
+              <rect x="10" y="7" width="4" height="14" rx="1" fill="#7B61FF" />
+              <rect x="16" y="3" width="4" height="18" rx="1" fill="#7B61FF" />
+            </svg>
+          </div>
+          <h3>Analise</h3>
+          <p>Veja seu progresso no heatmap</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="section section-roadmap" id="roadmap">
+    <div class="container">
+      <h2 class="section-title reveal">Roadmap</h2>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker done">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <polyline points="3,8 7,12 13,4" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-badge badge-done">Lançamento</span>
+            <h3>v1.0</h3>
+            <p>Timer Pomodoro, tópicos de estudo, histórico com heatmap, login com Google, 3 idiomas (PT-BR, EN, KO).
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker in-progress">
+            <span class="marker-pulse"></span>
+          </div>
+          <div class="timeline-card">
+            <span class="timeline-badge badge-progress">Em progresso</span>
+            <h3>Respostas aprimoradas</h3>
+            <p>Feedback visual e háptico melhorado para cada ação do usuário. Animações mais fluidas e responsivas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker future"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge badge-future">Futuro</span>
+            <h3>Interação entre usuários</h3>
+            <p>Recursos sociais para estudar junto e compartilhar progresso com amigos.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker future"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge badge-future">Futuro</span>
+            <h3>Cosméticos no app</h3>
+            <p>Personalize seu timer com temas e elementos visuais exclusivos adquiríveis dentro do app.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <img src="./assets/logo.png" alt="Podomoro" width="40" height="40">
+        <span>Podomoro</span>
+      </div>
+      <p class="footer-tagline">Feito por Lou</p>
+      <div class="footer-links">
+        <a href="#">GitHub</a>
+        <span class="footer-sep">|</span>
+        <a href="#">Play Store</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+
+</html>
