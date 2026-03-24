@@ -195,6 +195,8 @@ img {
   font-size: clamp(16px, 3vw, 20px);
   color: var(--text-secondary);
   margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .hero-description {
