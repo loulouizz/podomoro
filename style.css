@@ -239,7 +239,7 @@ img {
   border-radius: var(--radius);
   border: 1.5px solid var(--purple-accent);
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  transition: box-shadow 0.2s, background 0.2s;
   text-decoration: none;
 }
 
