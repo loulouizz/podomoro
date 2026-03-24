@@ -14,7 +14,9 @@
   <link rel="icon" href="./assets/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
 
@@ -31,29 +33,49 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links">
-        <li><a href="#historia">História</a></li>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#historia" data-i18n="nav.historia">História</a></li>
+        <li><a href="#funcionalidades" data-i18n="nav.funcionalidades">Funcionalidades</a></li>
+        <li><a href="#como-funciona" data-i18n="nav.comoFunciona">Como Funciona</a></li>
         <li><a href="#roadmap">Roadmap</a></li>
       </ul>
+      <div class="lang-selector">
+        <button class="lang-btn" aria-label="Change language">
+          <span class="lang-current">PT</span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="2 4 6 8 10 4"></polyline>
+          </svg>
+        </button>
+        <ul class="lang-dropdown">
+          <li><button data-lang="pt">PT-BR</button></li>
+          <li><button data-lang="en">English</button></li>
+          <li><button data-lang="ko">한국어</button></li>
+        </ul>
+      </div>
     </div>
   </nav>
 
   <!-- Hero -->
   <section class="hero" id="hero">
     <div class="hero-content">
-      <div class="hero-logo-wrapper">
-        <img src="./assets/logo.png" alt="Podomoro" class="hero-logo" width="80" height="80">
+      <div class="hero-text">
+        <div class="hero-logo-wrapper">
+          <img src="./assets/logo.png" alt="Podomoro" class="hero-logo" width="80" height="80">
+        </div>
+        <h1 class="hero-title">PODOMORO</h1>
+        <p class="hero-tagline" data-i18n="hero.tagline">Timer de estudo</p>
+        <p class="hero-description" data-i18n="hero.description">Implementação do método Pomodoro focando na experiência
+          do usuário</p>
+        <a href="" class="btn-cta" data-i18n="hero.cta">Disponível em breve na Play Store</a>
+        <div class="streak-dots">
+          <span class="dot filled"></span>
+          <span class="dot filled"></span>
+          <span class="dot filled"></span>
+          <span class="dot empty"></span>
+        </div>
       </div>
-      <h1 class="hero-title">PODOMORO</h1>
-      <p class="hero-tagline">Timer de estudo</p>
-      <p class="hero-description">Implementação do método Pomodoro focando na experiência do usuário</p>
-      <a href="#" class="btn-cta">Baixar na Play Store</a>
-      <div class="streak-dots">
-        <span class="dot filled"></span>
-        <span class="dot filled"></span>
-        <span class="dot filled"></span>
-        <span class="dot empty"></span>
+      <div class="hero-image">
+        <img src="./assets/823_1x_shots_so.png" alt="Screenshot do app Podomoro mostrando o timer"
+          class="hero-screenshot">
       </div>
     </div>
     <a href="#historia" class="scroll-indicator" aria-label="Rolar para baixo">
@@ -68,19 +90,19 @@
     <div class="container">
       <div class="story-layout reveal">
         <div class="story-text">
-          <h2 class="section-title">Por que Podomoro?</h2>
-          <p>
+          <h2 class="section-title" data-i18n="story.title">Por que Podomoro?</h2>
+          <p data-i18n-html="story.p1">
             A técnica Pomodoro original tem como símbolo um tomate. Mas durante meus estudos de coreano, descobri que
             <strong>포도 (podo)</strong> significa <strong>uva</strong> — então criei o nome brincando com a ordem das
             sílabas
           </p>
           <img src="./assets/syllable-swap.png" alt="Pomodoro vira Podomoro: sílabas MO e DO trocam de lugar"
             class="syllable-swap-img">
-          <p>
+          <p data-i18n="story.p2">
             Daí nasceu o Podomoro — um timer de estudo com tema de uva, feito para quem quer registrar sessões de foco
             de um jeito fácil, divertido e visual.
           </p>
-          <p>
+          <p data-i18n="story.p3">
             Criei o app que eu gostaria de usar, não porque já não existia ideia algo parecido, mas para experienciar o
             processo de desenvolvimento desde a ideia até o lançamento. Além de também, poder personalizar o quanto eu
             quiser.
@@ -117,7 +139,7 @@
   <!-- Funcionalidades -->
   <section class="section section-features" id="funcionalidades">
     <div class="container">
-      <h2 class="section-title reveal">Funcionalidades</h2>
+      <h2 class="section-title reveal" data-i18n="features.title">Funcionalidades</h2>
       <div class="features-grid">
 
         <div class="feature-card reveal reveal-delay-1">
@@ -130,8 +152,9 @@
                 font-weight="600">25:00</text>
             </svg>
           </div>
-          <h3>Timer Circular</h3>
-          <p>Progresso visual com timer de 5 a 120 minutos. Arraste para ajustar o tempo de foco.</p>
+          <h3 data-i18n="features.timer.title">Timer Circular</h3>
+          <p data-i18n="features.timer.desc">Progresso visual com timer de 5 a 120 minutos. Arraste para ajustar o tempo
+            de foco.</p>
         </div>
 
         <div class="feature-card reveal reveal-delay-2">
@@ -142,8 +165,9 @@
               <span style="background:#40C4FF"></span>
             </div>
           </div>
-          <h3>Tópicos de Estudo</h3>
-          <p>Organize seus estudos com tópicos personalizáveis. Cada tópico com sua própria cor.</p>
+          <h3 data-i18n="features.topics.title">Tópicos de Estudo</h3>
+          <p data-i18n="features.topics.desc">Organize seus estudos com tópicos personalizáveis. Cada tópico com sua
+            própria cor.</p>
         </div>
 
         <div class="feature-card reveal reveal-delay-3">
@@ -161,8 +185,9 @@
                 class="hm-2"></span><span class="hm-0"></span><span class="hm-1"></span><span class="hm-0"></span>
             </div>
           </div>
-          <h3>Histórico Heatmap</h3>
-          <p>Visualize seu progresso com um calendário estilo GitHub. Quanto mais estuda, mais escuro o roxo.</p>
+          <h3 data-i18n="features.heatmap.title">Histórico Heatmap</h3>
+          <p data-i18n="features.heatmap.desc">Visualize seu progresso com um calendário estilo GitHub. Quanto mais
+            estuda, mais escuro o roxo.</p>
         </div>
 
         <div class="feature-card reveal reveal-delay-4">
@@ -174,8 +199,9 @@
               <span class="dot empty"></span>
             </div>
           </div>
-          <h3>Streak de Foco</h3>
-          <p>Acompanhe sua sequência de sessões. 4 sessões de foco para uma pausa longa.</p>
+          <h3 data-i18n="features.streak.title">Streak de Foco</h3>
+          <p data-i18n="features.streak.desc">Acompanhe sua sequência de sessões. 4 sessões de foco para uma pausa
+            longa.</p>
         </div>
 
         <div class="feature-card reveal reveal-delay-5">
@@ -186,8 +212,9 @@
               <polygon points="21,20 21,28 28,24" fill="#7B61FF" />
             </svg>
           </div>
-          <h3>Timer em Background</h3>
-          <p>O timer continua rodando mesmo com o app minimizado. Som e vibração ao finalizar.</p>
+          <h3 data-i18n="features.background.title">Timer em Background</h3>
+          <p data-i18n="features.background.desc">O timer continua rodando mesmo com o app minimizado. Som e vibração ao
+            finalizar.</p>
         </div>
 
         <div class="feature-card reveal reveal-delay-6">
@@ -202,8 +229,8 @@
               <circle cx="30" cy="14" r="1.5" fill="rgba(123,97,255,0.3)" />
             </svg>
           </div>
-          <h3>Modo Escuro</h3>
-          <p>Tema escuro elegante com tons de roxo. Ou modo claro se preferir.</p>
+          <h3 data-i18n="features.darkmode.title">Modo Escuro</h3>
+          <p data-i18n="features.darkmode.desc">Tema escuro elegante com tons de roxo. Ou modo claro se preferir.</p>
         </div>
 
       </div>
@@ -213,7 +240,7 @@
   <!-- Como Funciona -->
   <section class="section section-steps" id="como-funciona">
     <div class="container">
-      <h2 class="section-title reveal">Como Funciona</h2>
+      <h2 class="section-title reveal" data-i18n="steps.title">Como Funciona</h2>
       <div class="steps reveal">
         <div class="step">
           <div class="step-circle">
@@ -222,8 +249,8 @@
               <circle cx="8" cy="8" r="4" fill="#7B61FF" />
             </svg>
           </div>
-          <h3>Escolha um tópico</h3>
-          <p>Selecione o que vai estudar</p>
+          <h3 data-i18n="steps.topic.title">Escolha um tópico</h3>
+          <p data-i18n="steps.topic.desc">Selecione o que vai estudar</p>
         </div>
         <div class="step-line"></div>
         <div class="step">
@@ -233,8 +260,8 @@
               <polyline points="12 7 12 12 15 15" stroke="#7B61FF" stroke-linecap="round" />
             </svg>
           </div>
-          <h3>Ajuste o tempo</h3>
-          <p>De 5 a 120 minutos</p>
+          <h3 data-i18n="steps.time.title">Ajuste o tempo</h3>
+          <p data-i18n="steps.time.desc">De 5 a 120 minutos</p>
         </div>
         <div class="step-line"></div>
         <div class="step active">
@@ -243,8 +270,8 @@
               <polygon points="9,6 9,18 19,12" fill="#fff" />
             </svg>
           </div>
-          <h3>Foque</h3>
-          <p>Timer roda, mesmo em background</p>
+          <h3 data-i18n="steps.focus.title">Foque</h3>
+          <p data-i18n="steps.focus.desc">Timer roda, mesmo em background</p>
         </div>
         <div class="step-line"></div>
         <div class="step">
@@ -255,8 +282,8 @@
               <rect x="16" y="3" width="4" height="18" rx="1" fill="#7B61FF" />
             </svg>
           </div>
-          <h3>Analise</h3>
-          <p>Veja seu progresso no heatmap</p>
+          <h3 data-i18n="steps.analyze.title">Analise</h3>
+          <p data-i18n="steps.analyze.desc">Veja seu progresso no heatmap</p>
         </div>
       </div>
     </div>
@@ -277,9 +304,10 @@
             </svg>
           </div>
           <div class="timeline-card">
-            <span class="timeline-badge badge-done">Lançamento</span>
+            <span class="timeline-badge badge-done" data-i18n="roadmap.v1.badge">Lançamento</span>
             <h3>v1.0</h3>
-            <p>Timer Pomodoro, tópicos de estudo, histórico com heatmap, login com Google, 3 idiomas (PT-BR, EN, KO).
+            <p data-i18n="roadmap.v1.desc">Timer Pomodoro, tópicos de estudo, histórico com heatmap, login com Google, 3
+              idiomas (PT-BR, EN, KO).
             </p>
           </div>
         </div>
@@ -289,27 +317,29 @@
             <span class="marker-pulse"></span>
           </div>
           <div class="timeline-card">
-            <span class="timeline-badge badge-progress">Em progresso</span>
-            <h3>Respostas aprimoradas</h3>
-            <p>Feedback visual e háptico melhorado para cada ação do usuário. Animações mais fluidas e responsivas.</p>
+            <span class="timeline-badge badge-progress" data-i18n="roadmap.v2.badge">Em progresso</span>
+            <h3 data-i18n="roadmap.v2.title">Respostas aprimoradas</h3>
+            <p data-i18n="roadmap.v2.desc">Feedback visual e háptico melhorado para cada ação do usuário. Animações mais
+              fluidas e responsivas.</p>
           </div>
         </div>
 
         <div class="timeline-item reveal">
           <div class="timeline-marker future"></div>
           <div class="timeline-card">
-            <span class="timeline-badge badge-future">Futuro</span>
-            <h3>Interação entre usuários</h3>
-            <p>Recursos sociais para estudar junto e compartilhar progresso com amigos.</p>
+            <span class="timeline-badge badge-future" data-i18n="roadmap.future">Futuro</span>
+            <h3 data-i18n="roadmap.v3.title">Interação entre usuários</h3>
+            <p data-i18n="roadmap.v3.desc">Recursos sociais para estudar junto e compartilhar progresso com amigos.</p>
           </div>
         </div>
 
         <div class="timeline-item reveal">
           <div class="timeline-marker future"></div>
           <div class="timeline-card">
-            <span class="timeline-badge badge-future">Futuro</span>
-            <h3>Cosméticos no app</h3>
-            <p>Personalize seu timer com temas e elementos visuais exclusivos adquiríveis dentro do app.</p>
+            <span class="timeline-badge badge-future" data-i18n="roadmap.future">Futuro</span>
+            <h3 data-i18n="roadmap.v4.title">Cosméticos no app</h3>
+            <p data-i18n="roadmap.v4.desc">Personalize seu timer com temas e elementos visuais exclusivos adquiríveis
+              dentro do app.</p>
           </div>
         </div>
 
@@ -324,11 +354,9 @@
         <img src="./assets/logo.png" alt="Podomoro" width="40" height="40">
         <span>Podomoro</span>
       </div>
-      <p class="footer-tagline">Feito por Lou</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Feito por Lou</p>
       <div class="footer-links">
         <a href="#">GitHub</a>
-        <span class="footer-sep">|</span>
-        <a href="#">Play Store</a>
       </div>
     </div>
   </footer>
